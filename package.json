@@ -2,22 +2,17 @@
   "name": "graduation-hotel-booking",
   "version": "0.1.0",
   "private": true,
-  "description": "酒店预订与客房管理系统 · workshop product 38 · https://app.bysj.site/?page=products&product=38",
+  "description": "酒店预订与客房智能分配系统：从在线订房到前台入住退房的闭环管理实践 · 工坊 product=38",
   "license": "MIT",
-  "keywords": [
-    "酒店管理系统",
-    "酒店预订",
-    "客房管理",
-    "前台入住",
-    "hotel-management",
-    "booking-system",
-    "bysj",
-    "graduation-project",
-    "showcase"
-  ],
   "homepage": "https://app.bysj.site/?page=products&product=38",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/babachen/graduation-hotel-booking.git"
-  }
+  },
+  "keywords": [
+    "酒店管理系统",
+    "酒店预订",
+    "客房管理",
+    "前台入住"
+  ]
 }

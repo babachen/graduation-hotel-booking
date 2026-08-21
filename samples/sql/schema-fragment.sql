@@ -1,4 +1,4 @@
--- showcase fragment only
+-- 展示用表结构片段（非完整库）
 CREATE TABLE IF NOT EXISTS demo_item (
   id BIGINT PRIMARY KEY AUTO_INCREMENT,
   title VARCHAR(200) NOT NULL,

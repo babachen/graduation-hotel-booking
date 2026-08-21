@@ -1,7 +1,5 @@
-# Architecture (showcase)
+# 架构说明（展示）
 
-Workshop product id: **38**
+本仓库为展示仓。完整业务架构与部署请以课题工坊为准：
 
-Live page: https://app.bysj.site/?page=products&product=38
-
-This repo ships documentation, screenshots, optional demo video, and tiny sample snippets only.
+https://app.bysj.site/?page=products&product=38

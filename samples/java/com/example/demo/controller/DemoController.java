@@ -2,12 +2,10 @@ package com.example.demo.controller;
 import com.example.common.Result;
 import org.springframework.web.bind.annotation.*;
 import java.util.*;
-/** Showcase API excerpt for 酒店预订与客房管理系统. */
+/** 示例接口（展示片段） */
 @RestController
 @RequestMapping("/api/demo")
 public class DemoController {
-  @GetMapping("/items")
-  public Result<?> items(@RequestParam(defaultValue="1") int page){
-    return Result.success(Map.of("page", page, "items", List.of(Map.of("id",1,"title","sample"))));
-  }
+  @GetMapping("/ping")
+  public Result<?> ping(){ return Result.success(Map.of("ok", true, "productId", 38)); }
 }
