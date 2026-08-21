@@ -1,0 +1,31 @@
+{
+  "productId": 38,
+  "images": [
+    {
+      "file": "screen-01.png",
+      "url": "http://file.bysj.site/blog/java/20260518_221944_846_20260316_233854_frame_01_5a1ffb.png",
+      "bytes": 674632
+    },
+    {
+      "file": "screen-02.png",
+      "url": "http://file.bysj.site/blog/java/20260518_221945_108_20260316_233854_frame_02_4fea46.png",
+      "bytes": 676701
+    },
+    {
+      "file": "screen-03.png",
+      "url": "http://file.bysj.site/blog/java/20260518_221946_375_20260316_233854_frame_06_931591.png",
+      "bytes": 907253
+    },
+    {
+      "file": "screen-04.png",
+      "url": "http://file.bysj.site/blog/java/20260518_221945_387_20260316_233854_frame_03_908b49.png",
+      "bytes": 821492
+    },
+    {
+      "file": "screen-05.png",
+      "url": "http://file.bysj.site/blog/java/20260518_221945_732_20260316_233854_frame_04_7a4c0a.png",
+      "bytes": 1359984
+    }
+  ],
+  "video": null
+}
